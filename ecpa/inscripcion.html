@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscripciones 2026 y Trámites | ECPA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="utility-bar"><div class="container utility-inner"><div class="utility-meta"><span>Santo Tomé 5130, CABA</span><span>Tel: 7093-6880</span><span>infoecpa@ecpa.edu.ar</span></div><div class="utility-links"><a href="nivel-inicial.html">Inicial</a><a href="nivel-primario.html">Primario</a><a href="nivel-secundario.html">Secundario</a></div></div></div>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand"><img src="assets/logo-ecpa.png" alt="ECPA" /><div><span class="brand-name">ECPA</span><span class="brand-sub">Escuela Cristiana de La Puerta Abierta</span></div></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Inicio</a>
+        <a href="nivel-inicial.html">Nivel Inicial</a>
+        <a href="nivel-primario.html">Nivel Primario</a>
+        <a href="nivel-secundario.html">Nivel Secundario</a>
+        <a href="nosotros.html">Nuestra Escuela</a>
+        <a href="inscripcion.html?tramite=contacto" class="active">Contacto e Ingreso</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="inscripcion.html" class="btn btn-primary">Formulario de Ingreso</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Inicio</a> / Admisiones y Trámites</div>
+      <h1>Admisiones 2026, Trámites y Contacto</h1>
+      <p>Completá la solicitud de ingreso para cualquiera de los tres niveles, gestioná constancias escolares o comunicate con nuestras secretarías.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="form-tabs">
+          <button type="button" class="form-tab active" data-tab="ingreso">Formulario de Ingreso 2026</button>
+          <button type="button" class="form-tab" data-tab="constancia">Constancia de Alumno Regular</button>
+          <button type="button" class="form-tab" data-tab="titulo">Certificado de Título en Trámite</button>
+          <button type="button" class="form-tab" data-tab="contacto">Contacto General</button>
+        </div>
+
+        <div class="grid-2" style="grid-template-columns:1.25fr 0.75fr;align-items:start;">
+          <!-- Left Form Panels -->
+          <div>
+            <!-- Panel 1: Enrollment Form -->
+            <div class="form-card" data-tab-panel="ingreso">
+              <form id="enrollForm">
+                <h3 class="form-section-title">1. Nivel y Curso Solicitado</h3>
+                <div class="fields-grid">
+                  <div class="field">
+                    <label for="eNivel">Nivel Educativo *</label>
+                    <select id="eNivel" required>
+                      <option value="Nivel Inicial">Nivel Inicial</option>
+                      <option value="Nivel Primario">Nivel Primario</option>
+                      <option value="Nivel Secundario">Nivel Secundario</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="eGrado">Sala / Grado / Año 2026 *</label>
+                    <input id="eGrado" type="text" placeholder="Ej: Sala de 4 / 3° Grado / 1° Año" required />
+                  </div>
+                </div>
+
+                <h3 class="form-section-title">2. Datos del Aspirante</h3>
+                <div class="fields-grid">
+                  <div class="field">
+                    <label for="eApellido">Apellido *</label>
+                    <input id="eApellido" type="text" required />
+                  </div>
+                  <div class="field">
+                    <label for="eNombre">Nombres completos *</label>
+                    <input id="eNombre" type="text" required />
+                  </div>
+                  <div class="field">
+                    <label for="eDni">DNI del alumno/a *</label>
+                    <input id="eDni" type="text" placeholder="Sin puntos" required />
+                  </div>
+                  <div class="field">
+                    <label for="eNacimiento">Fecha de nacimiento *</label>
+                    <input id="eNacimiento" type="date" required />
+                  </div>
+                  <div class="field field-full">
+                    <label for="eProcedencia">Escuela de procedencia (si corresponde)</label>
+                    <input id="eProcedencia" type="text" placeholder="Institución actual o anterior" />
+                  </div>
+                </div>
+
+                <h3 class="form-section-title">3. Datos del Padre, Madre o Tutor</h3>
+                <div class="fields-grid">
+                  <div class="field">
+                    <label for="eTutor">Nombre y Apellido del responsable *</label>
+                    <input id="eTutor" type="text" required />
+                  </div>
+                  <div class="field">
+                    <label for="eParentesco">Vínculo *</label>
+                    <select id="eParentesco" required>
+                      <option value="Madre">Madre</option>
+                      <option value="Padre">Padre</option>
+                      <option value="Tutor legal">Tutor legal</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="eEmail">Correo electrónico *</label>
+                    <input id="eEmail" type="email" required />
+                  </div>
+                  <div class="field">
+                    <label for="eTel">Teléfono / Celular *</label>
+                    <input id="eTel" type="tel" placeholder="11 ..." required />
+                  </div>
+                  <div class="field field-full">
+                    <label for="eDomicilio">Domicilio actual *</label>
+                    <input id="eDomicilio" type="text" placeholder="Calle, altura, localidad / barrio" required />
+                  </div>
+                  <div class="field field-full">
+                    <label for="eObs">Observaciones pedagógicas, médicas o hermanos en la escuela</label>
+                    <textarea id="eObs" rows="3" placeholder="Indique si tiene hermanos cursando en ECPA o información relevante para la entrevista."></textarea>
+                  </div>
+                </div>
+
+                <label class="check-row">
+                  <input type="checkbox" required />
+                  <span>Declaro conocer y adherir al Proyecto Educativo, Principios Cristianos y Declaración de Fe de la Escuela Cristiana de La Puerta Abierta (ECPA).</span>
+                </label>
+
+                <button type="submit" class="btn btn-primary" style="margin-top:1.5rem;width:100%;">Registrar Solicitud de Ingreso 2026</button>
+              </form>
+
+              <div class="notice-success" id="enrollResult">
+                <strong>Solicitud generada correctamente — Código <span id="enrollCode"></span></strong>
+                <p style="margin:0.45rem 0 0.85rem;font-size:0.9rem;">Para confirmar la recepción en <strong id="enrollDest"></strong>, hacé clic en el botón para enviar el comprobante desde tu correo:</p>
+                <pre id="enrollSummary" style="background:#fff;padding:0.85rem;border-radius:6px;border:1px solid #A7F3D0;font-size:0.8rem;white-space:pre-wrap;margin:0 0 0.85rem;"></pre>
+                <a id="enrollMailto" href="#" class="btn btn-primary">Enviar comprobante a Secretaría</a>
+              </div>
+            </div>
+
+            <!-- Panel 2: Constancia Regular -->
+            <div class="form-card" data-tab-panel="constancia" style="display:none;">
+              <form class="js-simple-form" data-result="constResult">
+                <h3 class="form-section-title">Solicitud de Constancia de Alumno Regular</h3>
+                <div class="fields-grid">
+                  <div class="field"><label>Nivel *</label><select required><option>Nivel Inicial</option><option>Nivel Primario</option><option>Nivel Secundario</option></select></div>
+                  <div class="field"><label>Curso / Grado / Sala *</label><input type="text" required /></div>
+                  <div class="field"><label>Apellido y Nombre del alumno/a *</label><input type="text" required /></div>
+                  <div class="field"><label>DNI del alumno/a *</label><input type="text" required /></div>
+                  <div class="field field-full"><label>A presentar ante *</label><input type="text" placeholder="Ej: ANSES, Obra Social, Transporte" required /></div>
+                  <div class="field field-full"><label>Correo electrónico de respuesta *</label><input type="email" required /></div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top:1.35rem;width:100%;">Solicitar Constancia</button>
+              </form>
+              <div class="notice-success" id="constResult">Solicitud registrada. La secretaría del nivel remitirá la constancia firmada dentro de las próximas 48 hs hábiles.</div>
+            </div>
+
+            <!-- Panel 3: Título en trámite -->
+            <div class="form-card" data-tab-panel="titulo" style="display:none;">
+              <form class="js-simple-form" data-result="tituloResult">
+                <h3 class="form-section-title">Certificado de Título en Trámite (Secundario)</h3>
+                <div class="fields-grid">
+                  <div class="field"><label>Apellido y Nombre completo *</label><input type="text" required /></div>
+                  <div class="field"><label>DNI *</label><input type="text" required /></div>
+                  <div class="field"><label>Año de egreso *</label><input type="text" placeholder="Ej: 2025" required /></div>
+                  <div class="field"><label>Correo electrónico *</label><input type="email" required /></div>
+                  <div class="field field-full"><label>Institución ante la que se presenta *</label><input type="text" placeholder="Universidad / Terciario / Empleador" required /></div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top:1.35rem;width:100%;">Solicitar Certificado</button>
+              </form>
+              <div class="notice-success" id="tituloResult">Solicitud registrada para Secretaría Secundaria (secretariasecundario@ecpa.edu.ar).</div>
+            </div>
+
+            <!-- Panel 4: Contacto -->
+            <div class="form-card" data-tab-panel="contacto" style="display:none;">
+              <form class="js-simple-form" data-result="contactResult">
+                <h3 class="form-section-title">Contacto General y Administración</h3>
+                <div class="fields-grid">
+                  <div class="field"><label>Nombre y Apellido *</label><input type="text" required /></div>
+                  <div class="field"><label>Correo electrónico *</label><input type="email" required /></div>
+                  <div class="field field-full"><label>Área destinataria</label><select><option>Administración (infoecpa@ecpa.edu.ar)</option><option>Secretaría Inicial</option><option>Secretaría Primaria</option><option>Secretaría Secundaria</option></select></div>
+                  <div class="field field-full"><label>Mensaje *</label><textarea rows="4" required></textarea></div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top:1.35rem;width:100%;">Enviar Consulta</button>
+              </form>
+              <div class="notice-success" id="contactResult">Consulta preparada. También podés comunicarte al 7093-6880 o por email directo a infoecpa@ecpa.edu.ar.</div>
+            </div>
+          </div>
+
+          <!-- Right Sidebar: Secretarías & Map -->
+          <div style="display:flex;flex-direction:column;gap:1.25rem;">
+            <div class="card">
+              <span class="badge crimson" style="width:fit-content;">Canales Directos</span>
+              <h4>Secretarías y Administración</h4>
+              <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.88rem;color:var(--muted);">
+                <li><strong>Dirección:</strong> Santo Tomé 5130, CABA</li>
+                <li><strong>Teléfono:</strong> 7093-6880</li>
+                <li><strong>Admin:</strong> infoecpa@ecpa.edu.ar</li>
+                <li><strong>Inicial:</strong> secretariainicial@ecpa.edu.ar</li>
+                <li><strong>Primaria:</strong> secretariaprimaria@ecpa.edu.ar</li>
+                <li><strong>Secundaria:</strong> secretariasecundario@ecpa.edu.ar</li>
+              </ul>
+            </div>
+            <div class="map-frame">
+              <iframe title="Mapa ECPA Santo Tomé 5130" src="https://maps.google.com/maps?q=Santo%20Tome%205130%20CABA&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><h4>ECPA</h4><p style="font-size:0.88rem;">Santo Tomé 5130, CABA · Tel: 7093-6880</p></div>
+        <div class="footer-col"><h4>Niveles</h4><ul><li><a href="nivel-inicial.html">Nivel Inicial</a></li><li><a href="nivel-primario.html">Nivel Primario</a></li><li><a href="nivel-secundario.html">Nivel Secundario</a></li></ul></div>
+        <div class="footer-col"><h4>Secretarías</h4><ul><li><a href="mailto:infoecpa@ecpa.edu.ar">infoecpa@ecpa.edu.ar</a></li><li><a href="mailto:secretariainicial@ecpa.edu.ar">secretariainicial@ecpa.edu.ar</a></li><li><a href="mailto:secretariaprimaria@ecpa.edu.ar">secretariaprimaria@ecpa.edu.ar</a></li><li><a href="mailto:secretariasecundario@ecpa.edu.ar">secretariasecundario@ecpa.edu.ar</a></li></ul></div>
+        <div class="footer-col"><h4>Comunidad</h4><ul><li><a href="nosotros.html">Misión y Declaración de Fe</a></li><li><a href="https://www.youtube.com/channel/UCUMN5nSnbF2jFc0KDor0EIw" target="_blank" rel="noopener">YouTube ECPA</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 ECPA · Escuela Cristiana de La Puerta Abierta.</span><span>Santo Tomé 5130, CABA</span></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

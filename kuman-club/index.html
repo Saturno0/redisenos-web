@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuman | Club de Pádel en Montecastro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <img src="assets/logo-kuman.jpg" alt="Kuman Club de Pádel" />
+        <div><strong>KUMAN</strong><span>Club de Pádel · Montecastro</span></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sedes" class="active">Canchas y Sedes</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#academia">Academia</a>
+        <a href="#armado">Armado de Partidos</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a class="btn btn-magenta" href="https://wa.me/5491154782654?text=Hola%20Kuman!%20Quiero%20reservar%20turno." target="_blank" rel="noopener">Reservar Turno</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-bg" src="assets/hero-padel.jpg" alt="Canchas panorámicas Kuman Club" />
+      <div class="hero-court-lines"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="tag-pill">Montecastro · CABA · 2 Sedes a 150 m</span>
+          <h1>Tu lugar para jugar <em>pádel</em> todo el año</h1>
+          <p>11 canchas full panorámicas de blíndex con césped sintético 1350 g (7 cubiertas y 4 al aire libre), Academia Merlo-Iezzi, Tienda Logic y quincho para tu tercer tiempo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-magenta" href="https://wa.me/5491154782654?text=Hola%20Kuman!%20Quiero%20reservar%20una%20cancha." target="_blank" rel="noopener">Reservar por WhatsApp</a>
+            <a class="btn btn-outline-light" href="#armado">Sumarme a un partido</a>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:#94A3B8;font-weight:700;margin-bottom:0.5rem;">Estado de Complejos</div>
+          <div class="panel-row">
+            <div><strong>Benito Juárez 2654</strong><span>Canchas descubiertas + Quincho</span></div>
+            <span class="count-badge">4 Pistas</span>
+          </div>
+          <div class="panel-row">
+            <div><strong>Santo Tomé 4769 / 4771</strong><span>Complejo indoor techado</span></div>
+            <span class="count-badge">7 Pistas</span>
+          </div>
+          <div class="panel-row">
+            <div><strong>Horarios de Apertura</strong><span>Lun–Sáb 08–00 hs · Dom 09–00 hs</span></div>
+            <span class="count-badge" style="color:#86EFAC;background:rgba(34,197,94,0.16);">Abierto</span>
+          </div>
+          <div style="margin-top:1.15rem;font-size:0.84rem;color:#CBD5E1;">Reserva con seña del 50%. Reprogramación sin cargo hasta 48 hs antes.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="sedes">
+      <div class="container">
+        <span class="kicker">Infraestructura</span>
+        <h2 class="section-title">Elegí tu sede en Montecastro</h2>
+        <p class="lead">Dos complejos separados por 150 metros para que elijas entre jugar al aire libre o bajo techo.</p>
+        <div class="sede-tabs">
+          <button type="button" class="sede-btn active" data-sede="benito">Benito Juárez 2654 (4 Descubiertas)</button>
+          <button type="button" class="sede-btn" data-sede="santotome">Santo Tomé 4769 / 4771 (7 Cubiertas)</button>
+        </div>
+        <div class="sede-card" id="sedeContainer"></div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios" style="padding-top:1rem;">
+      <div class="container">
+        <span class="kicker">Propuesta del Club</span>
+        <h2 class="section-title">Servicios y Comunidad</h2>
+        <div class="grid-4">
+          <article class="srv-card">
+            <div class="srv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <h3>Turnos Fijos</h3>
+            <p>Asegurá tu día y horario semanal fijo con garantía de 1 cancha y prioridad en ambas sedes.</p>
+          </article>
+          <article class="srv-card">
+            <div class="srv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+            <h3>Torneos y Ligas</h3>
+            <p>Americanos, ligas internas por categorías (C6, C7 y más) e interclubes durante todo el año.</p>
+          </article>
+          <article class="srv-card">
+            <div class="srv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Quincho para 20 Pers.</h3>
+            <p>Parrilla, metegol y mesa de pool en Benito Juárez 2654 para cumpleaños y post partidos.</p>
+          </article>
+          <article class="srv-card">
+            <div class="srv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+            <h3>Tienda Logic</h3>
+            <p>Paletas, indumentaria, pelotas y alquiler de equipamiento dentro del club.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="academia" style="padding-top:1rem;">
+      <div class="container">
+        <div class="academy-band">
+          <div>
+            <span class="kicker" style="color:#FDE68A;">Convenio Oficial</span>
+            <h2 style="font-size:clamp(1.8rem,3vw,2.5rem);margin-bottom:0.75rem;">Academia Internacional Merlo-Iezzi &amp; Escuelita</h2>
+            <p style="color:#DBEAFE;margin:0 0 1.35rem;">Clases individuales, en pareja o grupales con descuentos por packs, más nuestra Escuelita de Pádel para niños de todas las edades.</p>
+            <a class="btn btn-magenta" href="https://wa.me/5491154782654?text=Hola!%20Quiero%20consultar%20por%20clases%20con%20la%20Academia%20Merlo-Iezzi." target="_blank" rel="noopener">Consultar horarios de clases</a>
+          </div>
+          <img class="academy-logo" src="assets/logo-merlo-iezzi.png" alt="Academia Merlo-Iezzi" />
+        </div>
+
+        <div class="gallery-3">
+          <div class="gal-item"><img src="assets/kuman-partido.jpg" alt="Partidos en Kuman" /><div class="gal-label">Canchas abiertas y partidos por nivel</div></div>
+          <div class="gal-item"><img src="assets/kuman-reserva.jpg" alt="Reservas Kuman" /><div class="gal-label">Turnos de 08:00 a 00:00 hs</div></div>
+          <div class="gal-item"><img src="assets/kuman-cuadrada.jpg" alt="Club Kuman" /><div class="gal-label">Encuentro con amigos en Montecastro</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="armado" style="padding-top:1rem;">
+      <div class="container grid-2">
+        <div class="card">
+          <span class="kicker">Matchmaking</span>
+          <h3>Armado de Partidos</h3>
+          <p style="color:var(--muted);margin:0.4rem 0 0;">¿Te falta uno o querés jugar hoy? Completá tu nivel y coordinamos por WhatsApp.</p>
+          <form id="matchForm">
+            <div class="form-grid">
+              <input class="input" id="mNombre" type="text" placeholder="Tu nombre" required />
+              <select class="select" id="mNivel">
+                <option value="Principiante">Nivel: Principiante</option>
+                <option value="Intermedio" selected>Nivel: Intermedio</option>
+                <option value="Avanzado">Nivel: Avanzado</option>
+              </select>
+              <select class="select" id="mSede">
+                <option value="Cualquiera de las 2 sedes">Sede: Cualquiera</option>
+                <option value="Benito Juárez 2654">Benito Juárez 2654</option>
+                <option value="Santo Tomé 4769">Santo Tomé 4769</option>
+              </select>
+              <input class="input" id="mHorario" type="text" placeholder="Días/horarios disponibles" />
+            </div>
+            <button type="submit" class="btn btn-magenta" style="margin-top:1.15rem;width:100%;">Enviar pedido por WhatsApp</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <span class="kicker">Preguntas Frecuentes</span>
+          <h3>Información útil</h3>
+          <div style="margin-top:0.75rem;">
+            <div class="faq-item open"><button type="button" class="faq-q">¿Cuál es la política de cancelación y lluvia? <span>+</span></button><div class="faq-a">Las reservas se confirman con 50% de seña y se reprograman sin cargo con mínimo 48 hs de aviso o en caso de lluvia en cancha descubierta.</div></div>
+            <div class="faq-item"><button type="button" class="faq-q">¿Qué líneas de colectivo llegan al club? <span>+</span></button><div class="faq-a">Líneas 25, 47, 53, 85, 107, 109, 114, 124 y 135. Además hay estacionamiento propio para autos y bicicletas.</div></div>
+            <div class="faq-item"><button type="button" class="faq-q">¿Alquilan paletas y pelotas? <span>+</span></button><div class="faq-a">Sí, en recepción y Tienda Logic podés alquilar paletas o adquirir grips, pelotas y accesorios.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ubicacion" style="padding-top:1rem;">
+      <div class="container grid-2" style="align-items:center;">
+        <div class="map-frame">
+          <iframe title="Mapa Kuman Club Montecastro" src="https://maps.google.com/maps?q=Benito%20Juarez%202654%20CABA&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+        </div>
+        <div>
+          <span class="kicker">Cómo Llegar</span>
+          <h2 class="section-title">Montecastro, CABA</h2>
+          <p style="color:var(--muted);">Benito Juárez 2654 (4 canchas descubiertas + quincho)<br>Santo Tomé 4769 / 4771 (7 canchas cubiertas)</p>
+          <p style="font-weight:700;margin-top:1rem;">WhatsApp: +54 11 5478-2654 / +54 11 3490-1540</p>
+          <a class="btn btn-magenta" href="https://maps.google.com/?q=Benito+Juarez+2654,+CABA" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><h4>KUMAN Club de Pádel</h4><p style="font-size:0.88rem;">Tu lugar para la práctica de pádel y encuentro con amigos en Montecastro, CABA.</p></div>
+        <div class="footer-col"><h4>Sedes</h4><ul><li>Benito Juárez 2654, CABA</li><li>Santo Tomé 4769 / 4771, CABA</li></ul></div>
+        <div class="footer-col"><h4>Horarios</h4><ul><li>Lun a Sáb: 08:00 a 00:00 hs</li><li>Domingos: 09:00 a 00:00 hs</li></ul></div>
+        <div class="footer-col"><h4>Contacto</h4><ul><li><a href="https://wa.me/5491154782654" target="_blank" rel="noopener">11 5478-2654</a></li><li><a href="https://www.instagram.com/kuman_clubdepadel/" target="_blank" rel="noopener">@kuman_clubdepadel</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Kuman Club de Pádel · Montecastro, Buenos Aires.</div>
+    </div>
+  </footer>
+
+  <a class="wa-fab" href="https://wa.me/5491154782654" target="_blank" rel="noopener" aria-label="WhatsApp Kuman">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.92 9.88Z"/></svg>
+  </a>
+  <script src="app.js"></script>
+</body>
+</html>

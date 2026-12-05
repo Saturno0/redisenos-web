@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club APV | Ateneo Popular de Versailles</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <img src="assets/apv-crest-check2.png" alt="APV" />
+        <div><strong>CLUB APV</strong><span>Ateneo Popular de Versailles · 1938</span></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#propuestas" class="active">Propuestas</a>
+        <a href="#colonia">Colonia e Historia</a>
+        <a href="#instalaciones">Instalaciones</a>
+        <a href="#ademas">Además</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a class="btn btn-gold" href="https://wa.me/+5491162627147" target="_blank" rel="noopener">¡Sumate!</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-bg" src="assets/hero-apv.jpg" alt="Club APV Versailles" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="est-tag">Fundado el 2 de julio de 1938 · Roma 950</span>
+          <h1>Somos el club de barrio <span>más lindo</span></h1>
+          <p>Más de 85 años impulsando el deporte, la familia y la inclusión en Versailles. Pioneros en Cestoball, Natación y Básquet con 3 piletas climatizadas y 4 canchas.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://wa.me/+5491162627147" target="_blank" rel="noopener">Asociarme por WhatsApp</a>
+            <a class="btn btn-outline-light" href="#propuestas">Explorar actividades</a>
+          </div>
+        </div>
+        <aside class="brio-card">
+          <h3>Plataforma Virtual Brío</h3>
+          <p style="margin:0;color:#CBD5E1;font-size:0.94rem;">Gestioná todo tu vínculo con el club desde un solo lugar:</p>
+          <ul class="brio-list">
+            <li>• Actualización de datos personales del socio</li>
+            <li>• Consulta, descarga y pago de cuotas mensuales</li>
+            <li>• Acceso inmediato a tu carnet digital</li>
+          </ul>
+          <a class="btn btn-gold" style="width:100%;" href="https://apv.brio.club/" target="_blank" rel="noopener">Ingresar a apv.brio.club</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="heritage-strip">
+      <div class="container strip-grid">
+        <div><strong>1938</strong><span>Año de fundación</span></div>
+        <div><strong>3 Piletas</strong><span>Cubiertas climatizadas</span></div>
+        <div><strong>4 Canchas</strong><span>3 cubiertas + 1 exterior</span></div>
+        <div><strong>4 Gimnasios</strong><span>Y salones multiuso</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="propuestas">
+      <div class="container">
+        <span class="kicker">Deportes y Recreación</span>
+        <h2 class="section-title">Nuestras Propuestas</h2>
+        <div class="filter-bar">
+          <button type="button" class="disc-btn active" data-cat="all">Todas</button>
+          <button type="button" class="disc-btn" data-cat="grupales">Deportes Grupales</button>
+          <button type="button" class="disc-btn" data-cat="individuales">Individuales</button>
+          <button type="button" class="disc-btn" data-cat="acuatico">Desarrollo Acuático</button>
+          <button type="button" class="disc-btn" data-cat="contacto">Deportes de Contacto</button>
+        </div>
+        <div class="disc-grid" id="discGrid"></div>
+        <div style="margin-top:1.5rem;">
+          <a class="btn btn-navy" href="https://drive.google.com/file/d/1PMJWSQcOd5vvAW5wyrb7Ck2-wnmkOzqd/view?usp=sharing" target="_blank" rel="noopener">Ver grilla completa de Natación (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="colonia" style="padding-top:1rem;">
+      <div class="container grid-2">
+        <div>
+          <span class="kicker">Misión y Valores</span>
+          <h2 class="section-title">Comunidad, respeto e inclusión</h2>
+          <p style="color:var(--muted);">Nuestra misión es promover la actividad física, la salud y el encuentro familiar en un ambiente regido por el respeto, la honestidad, la solidaridad y el sentido de pertenencia barrial.</p>
+          <img src="assets/apv-4.jpg" alt="Pileta cubierta climatizada APV" style="border-radius:14px;margin-top:1.25rem;border:1px solid var(--border);" />
+        </div>
+        <div class="colonia-box">
+          <span class="est-tag" style="margin-bottom:0.65rem;">Colonia APV</span>
+          <h3 style="font-size:2.2rem;">Colonia de Verano e Invierno</h3>
+          <p style="color:#CBD5E1;margin:0.5rem 0 0;">Cuatro programas diseñados por edad e inclusión para disfrutar las vacaciones en el club:</p>
+          <div class="colonia-grid">
+            <div class="colonia-item"><strong>Deportiva</strong><span>Chicos de 9 a 13 años</span></div>
+            <div class="colonia-item"><strong>Recreativa</strong><span>De 3 años (sin pañales) a 13 años</span></div>
+            <div class="colonia-item"><strong>Maternal</strong><span>Salas de 2 y 3 años con pañales</span></div>
+            <div class="colonia-item"><strong>Movimiento sin barreras</strong><span>3 a 12 años con desafíos en el desarrollo</span></div>
+          </div>
+          <a class="btn btn-gold" style="margin-top:1.35rem;" href="https://drive.google.com/file/d/1rMe5R9pktHEsZSWL8Z53FZibhEMazuw5/view?usp=sharing" target="_blank" rel="noopener">Ver propuesta completa (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="instalaciones" style="padding-top:1rem;">
+      <div class="container">
+        <span class="kicker">Fotos Reales</span>
+        <h2 class="section-title">Nuestras Instalaciones</h2>
+        <div class="gallery-3">
+          <div class="gal-card"><img src="assets/apv-7.jpg" alt="Natatorio principal APV" /><div class="gal-caption">Natatorio cubierto climatizado</div></div>
+          <div class="gal-card"><img src="assets/apv-6.jpg" alt="Escuelita de natación APV" /><div class="gal-caption">Escuelita de Desarrollo Acuático</div></div>
+          <div class="gal-card"><img src="assets/apv-9.jpg" alt="Cancha cubierta APV" /><div class="gal-caption">Canchas cubiertas multideporte</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ademas" style="padding-top:1rem;">
+      <div class="container">
+        <span class="kicker">Servicios del Club</span>
+        <h2 class="section-title">Además en APV...</h2>
+        <div class="services-4">
+          <article class="srv-box"><div><h4>Buffet</h4><p>Cantina del Ateneo para compartir después de entrenar.</p></div><a class="srv-link" href="https://www.instagram.com/cantinadelateneo/" target="_blank" rel="noopener">Instagram →</a></article>
+          <article class="srv-box"><div><h4>GYM RedFit</h4><p>Musculación y entrenamiento en el club.</p></div><a class="srv-link" href="https://www.instagram.com/redfit_versailles/" target="_blank" rel="noopener">Instagram →</a></article>
+          <article class="srv-box"><div><h4>Flotario Repoint</h4><p>Espacio de relajación y recuperación.</p></div><a class="srv-link" href="https://www.instagram.com/repoint.ar/" target="_blank" rel="noopener">Instagram →</a></article>
+          <article class="srv-box"><div><h4>Indumentaria</h4><p>Tienda oficial APV Store.</p></div><a class="srv-link" href="https://www.instagram.com/apvstoree/" target="_blank" rel="noopener">Instagram →</a></article>
+          <article class="srv-box"><div><h4>Cumpleaños</h4><p>Festejos deportivos y recreativos en APV.</p></div><a class="srv-link" href="https://drive.google.com/file/d/1Bk4oyW5-vwStbHJzopCCpQ0oyFqU8gcL/view" target="_blank" rel="noopener">Propuesta PDF →</a></article>
+          <article class="srv-box"><div><h4>Centro de Estética</h4><p>Atenea Estética Integral dentro del club.</p></div><a class="srv-link" href="https://www.instagram.com/atenea.estetica.apv/" target="_blank" rel="noopener">Instagram →</a></article>
+          <article class="srv-box"><div><h4>Alquileres</h4><p>Alquiler de espacios y canchas por WhatsApp.</p></div><a class="srv-link" href="https://wa.me/+5491162627147" target="_blank" rel="noopener">Consultar →</a></article>
+          <article class="srv-box"><div><h4>Colonia Invierno / Verano</h4><p>Información completa de colonias.</p></div><a class="srv-link" href="https://drive.google.com/file/d/14OvPXwOBjXDbpzl4SqSWkby3n5iSgzgj/view" target="_blank" rel="noopener">Ver PDF →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto" style="padding-top:1rem;">
+      <div class="container grid-2">
+        <div class="map-frame">
+          <iframe title="Mapa Club APV Roma 950" src="https://maps.google.com/maps?q=Roma%20950%20CABA&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+        </div>
+        <div>
+          <span class="kicker">Sumate a la familia de APV</span>
+          <h2 class="section-title">Roma 950, Versailles, CABA</h2>
+          <p style="color:var(--muted);">WhatsApp: <strong>11 6262-7147</strong><br>Contacto: <a href="mailto:contacto@clubapv.com.ar" style="color:var(--navy);font-weight:700;">contacto@clubapv.com.ar</a><br>Tesorería: <a href="mailto:tesoreria@clubapv.com.ar" style="color:var(--navy);font-weight:700;">tesoreria@clubapv.com.ar</a></p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.25rem;">
+            <a class="btn btn-gold" href="https://wa.me/+5491162627147" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+            <a class="btn btn-navy" href="http://linktr.ee/somosapv" target="_blank" rel="noopener">Linktree Oficial</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><h4>CLUB APV</h4><p style="font-size:0.88rem;">Ateneo Popular de Versailles. Fundado el 2 de julio de 1938 en Roma 950, CABA.</p></div>
+        <div class="footer-col"><h4>Propuestas</h4><ul><li><a href="#propuestas">Deportes Grupales</a></li><li><a href="#propuestas">Deportes Individuales</a></li><li><a href="#propuestas">Desarrollo Acuático</a></li><li><a href="#propuestas">Deportes de Contacto</a></li></ul></div>
+        <div class="footer-col"><h4>Contacto</h4><ul><li><a href="https://wa.me/+5491162627147" target="_blank" rel="noopener">WhatsApp: 11 6262-7147</a></li><li><a href="mailto:contacto@clubapv.com.ar">contacto@clubapv.com.ar</a></li><li><a href="mailto:tesoreria@clubapv.com.ar">tesoreria@clubapv.com.ar</a></li></ul></div>
+        <div class="footer-col"><h4>Accesos</h4><ul><li><a href="https://apv.brio.club/" target="_blank" rel="noopener">Plataforma Brío</a></li><li><a href="http://linktr.ee/somosapv" target="_blank" rel="noopener">Linktree</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Club APV · Ateneo Popular de Versailles · Roma 950, CABA.</div>
+    </div>
+  </footer>
+
+  <a class="wa-fab" href="https://wa.me/+5491162627147" target="_blank" rel="noopener" aria-label="WhatsApp Club APV">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.92 9.88Z"/></svg>
+  </a>
+  <script src="app.js"></script>
+</body>
+</html>

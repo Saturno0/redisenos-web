@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tiempo de yoga | Antonella De Poli · Villa Devoto</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-lotus">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c2.5 3.5 4 6.8 4 9.5A4 4 0 0 1 8 12.5C8 9.8 9.5 6.5 12 3Z"/><path d="M5 12c2.5.4 4.8 1.9 6 4.5-2.6.5-5.2-.4-6.8-2.3-.5-.7-.2-1.8.8-2.2Z"/><path d="M19 12c-2.5.4-4.8 1.9-6 4.5 2.6.5 5.2-.4 6.8-2.3.5-.7.2-1.8-.8-2.2Z"/></svg>
+        </span>
+        <div><strong>tiempo de yoga</strong><span>Villa Devoto &amp; Villa Real</span></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#clases">Las clases</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#prenatal">Prenatal</a>
+        <a href="#contacto">Sedes</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a class="btn btn-terracotta" href="https://wa.me/5491141459885" target="_blank" rel="noopener">WhatsApp 11 4145-9885</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Hatha Yoga · Elementos Iyengar · Prenatal</span>
+          <h1>Profundizá en la <em>inteligencia</em> de tu cuerpo</h1>
+          <p>Clases grupales de 1 hora 15 minutos con cierre de relajación guiada y sesiones individuales en estudio o a domicilio. Todos los niveles bienvenidos, sin experiencia previa.</p>
+          <div class="hero-actions">
+            <a class="btn btn-terracotta" href="https://wa.me/5491141459885?text=Hola%20Anto!%20Quiero%20consultar%20por%20las%20clases%20de%20yoga." target="_blank" rel="noopener">Reservar mi lugar</a>
+            <a class="btn btn-outline" href="#horarios">Ver horarios semanales</a>
+          </div>
+        </div>
+        <div class="arch-frame">
+          <img src="assets/hero-yoga.jpg" alt="Estudio cálido de Tiempo de Yoga" />
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <blockquote>“El yoga es un viaje del ser, a través del ser, hacia el ser.”</blockquote>
+        <cite>Geeta Iyengar</cite>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-mi">
+      <div class="container bio-grid">
+        <div class="bio-photo">
+          <img src="assets/antonella-real.jpg" alt="Antonella De Poli, Profesora de Yoga" />
+        </div>
+        <div>
+          <span class="eyebrow">Sobre mí</span>
+          <h2 class="section-title">Antonella De Poli</h2>
+          <p style="color:var(--muted);">Tengo 33 años, soy Profesora de Inglés y Profesora de Yoga formada en Panambí Yoga desde 2018. En cada clase integro el Hatha Yoga y los elementos Iyengar con herramientas corporales pensadas para que habites tu cuerpo con mayor presencia, movilidad y calma.</p>
+          <div class="tags-wrap">
+            <span class="soft-tag">Yoga Interpersonal</span>
+            <span class="soft-tag">Yoga para Niños</span>
+            <span class="soft-tag">Restaurativo &amp; Yoga Nidra</span>
+            <span class="soft-tag">Masaje Tailandés</span>
+            <span class="soft-tag">Biomecánica &amp; Eutonía</span>
+            <span class="soft-tag">Esferodinamia &amp; Biodanza</span>
+            <span class="soft-tag">Yoga &amp; Embarazo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="clases">
+      <div class="container">
+        <span class="eyebrow">Modalidades</span>
+        <h2 class="section-title">Las clases</h2>
+        <p class="lead">Practicamos con bolsters, cintos, bloques, mantas, sillas, pared y kuruntas.</p>
+        <div class="mod-pills" id="modPills"></div>
+        <div class="mod-showcase" id="modShowcase"></div>
+      </div>
+    </section>
+
+    <section class="section" id="horarios">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;">
+          <div>
+            <span class="eyebrow">Grilla Vigente</span>
+            <h2 class="section-title">Horarios Grupales</h2>
+          </div>
+          <div class="filter-row">
+            <button type="button" class="filter-btn active" data-filter="all">Todas las sedes</button>
+            <button type="button" class="filter-btn" data-filter="Espacio KINE+">Espacio KINE+ (Devoto)</button>
+            <button type="button" class="filter-btn" data-filter="Panambí Yoga">Panambí Yoga (Villa Real)</button>
+          </div>
+        </div>
+        <div class="timetable" id="timetable"></div>
+      </div>
+    </section>
+
+    <section class="section section-sand" id="prenatal">
+      <div class="container prenatal-grid">
+        <div>
+          <span class="eyebrow">Acompañamiento Gestacional</span>
+          <h2 class="section-title">Diez razones para practicar Yoga Prenatal</h2>
+          <p style="color:var(--muted);margin-bottom:1.5rem;">Un espacio cuidado para transitar el embarazo integrando movimiento expresivo, eutonía, ayurveda, esferodinamia y automasaje.</p>
+          <img src="assets/yoga-elementos.jpg" alt="Elementos de yoga y práctica prenatal" style="border-radius:18px;border:1px solid var(--border);" />
+        </div>
+        <div class="reasons-list">
+          <div class="reason-card"><span class="reason-num">01</span><span>Mejora la postura y alivia tensiones lumbares.</span></div>
+          <div class="reason-card"><span class="reason-num">02</span><span>Fortalece y da conciencia al suelo pélvico.</span></div>
+          <div class="reason-card"><span class="reason-num">03</span><span>Entrena la respiración consciente para el parto.</span></div>
+          <div class="reason-card"><span class="reason-num">04</span><span>Reduce el estrés y favorece la calma mental.</span></div>
+          <div class="reason-card"><span class="reason-num">05</span><span>Mejora la calidad del descanso nocturno.</span></div>
+          <div class="reason-card"><span class="reason-num">06</span><span>Estimula la circulación y reduce la pesadez.</span></div>
+          <div class="reason-card"><span class="reason-num">07</span><span>Aumenta la movilidad y apertura de caderas.</span></div>
+          <div class="reason-card"><span class="reason-num">08</span><span>Profundiza el vínculo afectivo con tu bebé.</span></div>
+          <div class="reason-card"><span class="reason-num">09</span><span>Integra eutonía, esferodinamia y automasaje.</span></div>
+          <div class="reason-card"><span class="reason-num">10</span><span>Brinda contención junto a otras madres.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container bio-grid" style="grid-template-columns:1fr 1fr;">
+        <div>
+          <span class="eyebrow">Dónde practicamos</span>
+          <h2 class="section-title">Villa Devoto &amp; Villa Real</h2>
+          <p style="color:var(--muted);"><strong>Espacio KINE+:</strong> Baigorria 5207, Villa Devoto, CABA.<br><strong>Panambí Yoga Iyengar:</strong> Nazarre 5531, Villa Real, CABA.</p>
+          <p style="font-weight:700;margin:1.25rem 0;">WhatsApp directo: 11 4145-9885</p>
+          <a class="btn btn-terracotta" href="https://wa.me/5491141459885" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
+        <div class="map-frame">
+          <iframe title="Mapa Villa Devoto Baigorria 5207" src="https://maps.google.com/maps?q=Baigorria%205207%20CABA&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><h4>tiempo de yoga</h4><p style="font-size:0.88rem;">Hatha Yoga, Elementos Iyengar, Yoga Suave y Prenatal por Antonella De Poli.</p></div>
+        <div class="footer-col"><h4>Sedes</h4><ul><li>Baigorria 5207 · Villa Devoto</li><li>Nazarre 5531 · Villa Real</li></ul></div>
+        <div class="footer-col"><h4>Contacto</h4><ul><li><a href="https://wa.me/5491141459885" target="_blank" rel="noopener">WhatsApp: 11 4145-9885</a></li><li>Clases grupales e individuales</li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Tiempo de Yoga · Antonella De Poli · CABA.</div>
+    </div>
+  </footer>
+
+  <a class="wa-fab" href="https://wa.me/5491141459885" target="_blank" rel="noopener" aria-label="WhatsApp Tiempo de Yoga">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.92 9.88Z"/></svg>
+  </a>
+  <script src="app.js"></script>
+</body>
+</html>

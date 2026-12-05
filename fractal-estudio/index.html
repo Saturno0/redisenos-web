@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fractal. Estudio Fotográfico | Villa del Parque, CABA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="prism-line"></div>
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <img src="assets/logo-fractal.svg" alt="Fractal Estudio Fotográfico" />
+        <span>Estudio Fotográfico</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#estudios" class="active">Estudios</a>
+        <a href="#equipos">Equipos y Props</a>
+        <a href="#comparativa">Especificaciones</a>
+        <a href="#cotizar">Reservas</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a class="btn btn-prism" href="#cotizar">Cotizar Jornada</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="mono-tag">Tinogasta 3876 · Villa del Parque, CABA</span>
+            <h1>500 m² para producciones fotográficas y audiovisuales</h1>
+            <p>Ex fábrica metalúrgica reconvertida en tres estudios independientes completamente equipados, coworking de producción, cocina, energía trifásica e iluminación Visico incluida.</p>
+            <div class="hero-actions">
+              <a class="btn btn-prism" href="#cotizar">Consultar disponibilidad</a>
+              <a class="btn btn-ghost" href="#estudios">Explorar los 3 estudios</a>
+            </div>
+          </div>
+          <div class="hero-mosaic">
+            <img src="assets/studio-01.jpg" alt="Estudio 1 Fractal" />
+            <img src="assets/studio-02.jpg" alt="Estudio 2 sector fabril" />
+            <img src="assets/studio-03.jpg" alt="Estudio 3 sinfín" />
+            <img src="assets/coworking.jpg" alt="Área coworking Fractal" />
+          </div>
+        </div>
+        <div class="spec-bar">
+          <div><strong>500 m²</strong><span>Superficie Total</span></div>
+          <div><strong>3 Sets</strong><span>Independientes</span></div>
+          <div><strong>4,7 m</strong><span>Altura Máxima</span></div>
+          <div><strong>Trifásica</strong><span>En los 3 Estudios</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="estudios">
+      <div class="container">
+        <span class="kicker">Planos y Capacidades</span>
+        <h2 class="section-title">Tres estudios adaptados a cada rodaje</h2>
+        <div class="studio-switcher">
+          <button type="button" class="studio-btn active" data-studio="est1">Estudio 1 (166 m²)</button>
+          <button type="button" class="studio-btn" data-studio="est2">Estudio 2 (130 m²)</button>
+          <button type="button" class="studio-btn" data-studio="est3">Estudio 3 (36 m²)</button>
+        </div>
+        <div class="studio-deck" id="studioDeck"></div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="equipos">
+      <div class="container">
+        <span class="kicker" style="color:#67E8F9;">Equipamiento e Inventario</span>
+        <h2 class="section-title" style="margin-bottom:2rem;">Iluminación incluida &amp; Props de diseño</h2>
+        <div class="grid-2">
+          <article class="dark-card">
+            <h3>Kit de Iluminación Incluido</h3>
+            <p style="color:#94A3B8;margin:0.5rem 0 0;">Disponible en cada uno de los tres estudios sin cargo adicional:</p>
+            <ul class="spec-ul">
+              <li>3 flashes Visico VC 600 HH III PLUS + disparadores VC-801TX</li>
+              <li>Octoboxes de 150 cm / 122 cm con grilla y Softboxes 70 × 100 cm</li>
+              <li>Stripbox (Estudio 1) y Beauty Dish (Estudio 3)</li>
+              <li>Trípodes Phottix / Godox, brazo jirafa y portafondos</li>
+              <li>Camarín con espejo Hollywood, vaporizador, perchero, Wi-Fi y audio BT</li>
+            </ul>
+          </article>
+          <article class="dark-card">
+            <h3>Alquiler de Props &amp; Escenografía</h3>
+            <p style="color:#94A3B8;margin:0.5rem 0 0;">Disponibles de forma individual o en combo por jornada completa:</p>
+            <ul class="spec-ul">
+              <li>Arcos autoportantes: Chico (1,66 × 0,76 m), Mediano (1,87 × 0,86 m) y Grande (2,07 × 0,95 m)</li>
+              <li>Pedestales geométricos: cilindros (36 cm), hexágonos (35 cm) y rectángulos (40 cm)</li>
+              <li>Ola reforzada (1,50 × 0,50 × 0,70 m) y escalera de 3 escalones</li>
+              <li>Paneles curvos de madera y caja de luz LED</li>
+              <li>Área común de coworking, descanso y cocina con heladera y microondas</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comparativa">
+      <div class="container">
+        <span class="kicker">Ficha Técnica</span>
+        <h2 class="section-title">Comparativa de Estudios</h2>
+        <div class="compare-wrap">
+          <table>
+            <thead>
+              <tr><th>Estudio</th><th>Superficie</th><th>Altura</th><th>Sinfín / Estética</th><th>Energía y Comodidades</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Estudio 1</strong></td><td>166 m²</td><td>4,7 m</td><td>Sinfín 8 × 4,5 m</td><td>Acceso vehicular, 18 tomas trifásicas, AC 15.000W, blackout, baño accesible</td></tr>
+              <tr><td><strong>Estudio 2</strong></td><td>130 m²</td><td>4,5 m</td><td>60 m² fabril + hormigón</td><td>Patio 1 × 3 m, luz natural + blackout, 14 tomas trifásicas, 3 WC + accesible</td></tr>
+              <tr><td><strong>Estudio 3</strong></td><td>36 m²</td><td>2,8 m</td><td>Sinfín 3,3 × 3,5 m</td><td>Ventanales luz natural, baño privado, camarín Hollywood, 10 tomas, A/C</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cotizar" style="padding-top:1rem;">
+      <div class="container grid-2">
+        <div class="card">
+          <span class="kicker">Presupuestos</span>
+          <h3>Cotizá tu jornada</h3>
+          <p style="color:var(--muted);margin:0.4rem 0 0;">Armá tu consulta y enviala directo por WhatsApp al 11 2588-1399.</p>
+          <form id="quoteForm">
+            <div class="form-grid">
+              <input class="input" id="fNombre" type="text" placeholder="Nombre o productora" required />
+              <select class="select" id="fEstudio">
+                <option value="Estudio 1 (166 m²)">Estudio 1 (166 m²)</option>
+                <option value="Estudio 2 (130 m²)">Estudio 2 (130 m²)</option>
+                <option value="Estudio 3 (36 m²)">Estudio 3 (36 m²)</option>
+                <option value="Estudio + Combo Props">Estudio + Combo Props</option>
+              </select>
+              <select class="select" id="fJornada">
+                <option value="Media jornada">Media jornada</option>
+                <option value="Jornada completa" selected>Jornada completa</option>
+                <option value="Varios días / Rodaje">Varios días / Rodaje</option>
+              </select>
+              <input class="input" id="fFecha" type="text" placeholder="Fecha o requerimiento" />
+            </div>
+            <button type="submit" class="btn btn-prism" style="margin-top:1.15rem;width:100%;">Consultar por WhatsApp</button>
+          </form>
+        </div>
+        <div class="map-frame" id="ubicacion">
+          <iframe title="Mapa Fractal Tinogasta 3876" src="https://maps.google.com/maps?q=Tinogasta%203876%20CABA&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="prism-line" style="margin-bottom:3rem;"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><img src="assets/logo-fractal.svg" alt="Fractal" style="height:24px;margin-bottom:0.75rem;" /><p style="font-size:0.88rem;">Espacio de 500 m² para producciones fotográficas y audiovisuales en CABA.</p></div>
+        <div class="footer-col"><h4>Estudios</h4><ul><li><a href="#estudios">Estudio 1 (166 m²)</a></li><li><a href="#estudios">Estudio 2 (130 m²)</a></li><li><a href="#estudios">Estudio 3 (36 m²)</a></li></ul></div>
+        <div class="footer-col"><h4>Contacto</h4><ul><li>Tinogasta 3876, Villa del Parque</li><li><a href="https://api.whatsapp.com/send/?phone=5491125881399" target="_blank" rel="noopener">WhatsApp: 11 2588-1399</a></li><li><a href="mailto:info@fractalestudio.com.ar">info@fractalestudio.com.ar</a></li></ul></div>
+        <div class="footer-col"><h4>Redes</h4><ul><li><a href="https://www.instagram.com/fractalestudio.ba/" target="_blank" rel="noopener">Instagram: @fractalestudio.ba</a></li><li><a href="https://www.facebook.com/fractalestudio.ba/" target="_blank" rel="noopener">Facebook: fractalestudio.ba</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2026 Fractal. Estudio Fotográfico · Tinogasta 3876, Villa del Parque, CABA.</div>
+    </div>
+  </footer>
+
+  <a class="wa-fab" href="https://api.whatsapp.com/send/?phone=5491125881399" target="_blank" rel="noopener" aria-label="WhatsApp Fractal">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.89 9.89 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.92-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.02c0 5.47-4.45 9.92-9.92 9.88Z"/></svg>
+  </a>
+  <script src="app.js"></script>
+</body>
+</html>
